@@ -1,0 +1,11 @@
+{
+  "name": "THE バカラ大会",
+  "short_name": "バカラ大会",
+  "description": "6人テーブル、12ハンド、最終シークレットベットで競うバカラ大会シミュレーター。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080604",
+  "theme_color": "#090705",
+  "orientation": "portrait-primary",
+  "lang": "ja"
+}
